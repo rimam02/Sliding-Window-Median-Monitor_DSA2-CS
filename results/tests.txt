@@ -1,0 +1,9 @@
+test_adversarial (__main__.Tests.test_adversarial) ... ok
+test_examples (__main__.Tests.test_examples) ... ok
+test_invalid (__main__.Tests.test_invalid) ... ok
+test_random (__main__.Tests.test_random) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.295s
+
+OK

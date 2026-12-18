@@ -1,0 +1,82 @@
+n,distribution,w,approach,median_ms,peak_heap_entries,correct
+1000,random,10,sorting,0.54,,True
+1000,random,10,lazy heaps,2.3824,214,True
+1000,random,10,bounded heaps,1.7652,21,True
+1000,random,100,sorting,3.6284,,True
+1000,random,100,lazy heaps,1.4896,794,True
+1000,random,100,bounded heaps,1.4354,201,True
+1000,random,500,sorting,9.4786,,True
+1000,random,500,lazy heaps,0.9467,984,True
+1000,random,500,bounded heaps,0.9692,984,True
+1000,increasing,10,sorting,0.1463,,True
+1000,increasing,10,lazy heaps,1.0317,1000,True
+1000,increasing,10,bounded heaps,1.0398,21,True
+1000,increasing,100,sorting,0.4098,,True
+1000,increasing,100,lazy heaps,1.049,1000,True
+1000,increasing,100,bounded heaps,1.0993,201,True
+1000,increasing,500,sorting,0.824,,True
+1000,increasing,500,lazy heaps,0.8613,1000,True
+1000,increasing,500,bounded heaps,0.9032,1000,True
+1000,duplicates,10,sorting,0.2479,,True
+1000,duplicates,10,lazy heaps,1.1815,95,True
+1000,duplicates,10,bounded heaps,1.1282,21,True
+1000,duplicates,100,sorting,2.5499,,True
+1000,duplicates,100,lazy heaps,1.1723,681,True
+1000,duplicates,100,bounded heaps,1.1889,201,True
+1000,duplicates,500,sorting,7.8721,,True
+1000,duplicates,500,lazy heaps,0.9078,901,True
+1000,duplicates,500,bounded heaps,0.9331,901,True
+5000,random,10,sorting,1.3427,,True
+5000,random,10,lazy heaps,6.8037,774,True
+5000,random,10,bounded heaps,5.7502,21,True
+5000,random,100,sorting,15.2069,,True
+5000,random,100,lazy heaps,6.6227,3735,True
+5000,random,100,bounded heaps,6.216,201,True
+5000,random,500,sorting,82.8393,,True
+5000,random,500,lazy heaps,6.3406,4661,True
+5000,random,500,bounded heaps,6.5771,1001,True
+5000,increasing,10,sorting,0.7839,,True
+5000,increasing,10,lazy heaps,5.6048,5000,True
+5000,increasing,10,bounded heaps,5.3483,21,True
+5000,increasing,100,sorting,2.4218,,True
+5000,increasing,100,lazy heaps,5.8998,5000,True
+5000,increasing,100,bounded heaps,6.0379,201,True
+5000,increasing,500,sorting,7.7498,,True
+5000,increasing,500,lazy heaps,5.9295,5000,True
+5000,increasing,500,bounded heaps,6.2975,1001,True
+5000,duplicates,10,sorting,1.4031,,True
+5000,duplicates,10,lazy heaps,6.3442,109,True
+5000,duplicates,10,bounded heaps,5.9743,21,True
+5000,duplicates,100,sorting,14.1627,,True
+5000,duplicates,100,lazy heaps,6.904,3343,True
+5000,duplicates,100,bounded heaps,6.5593,201,True
+5000,duplicates,500,sorting,71.6607,,True
+5000,duplicates,500,lazy heaps,6.7121,3501,True
+5000,duplicates,500,bounded heaps,6.8655,1001,True
+20000,random,10,sorting,5.677,,True
+20000,random,10,lazy heaps,30.0672,2095,True
+20000,random,10,bounded heaps,23.6755,21,True
+20000,random,100,sorting,63.1975,,True
+20000,random,100,lazy heaps,29.7209,13453,True
+20000,random,100,bounded heaps,25.2348,201,True
+20000,random,500,sorting,367.2541,,True
+20000,random,500,lazy heaps,27.6755,17683,True
+20000,random,500,bounded heaps,27.6025,1001,True
+20000,increasing,10,sorting,3.1066,,True
+20000,increasing,10,lazy heaps,22.7024,20000,True
+20000,increasing,10,bounded heaps,21.4183,21,True
+20000,increasing,100,sorting,9.4505,,True
+20000,increasing,100,lazy heaps,24.6135,20000,True
+20000,increasing,100,bounded heaps,23.8682,201,True
+20000,increasing,500,sorting,33.0129,,True
+20000,increasing,500,lazy heaps,25.0896,20000,True
+20000,increasing,500,bounded heaps,26.5938,1001,True
+20000,duplicates,10,sorting,5.7408,,True
+20000,duplicates,10,lazy heaps,25.3371,158,True
+20000,duplicates,10,bounded heaps,24.0267,21,True
+20000,duplicates,100,sorting,59.5137,,True
+20000,duplicates,100,lazy heaps,31.0807,11640,True
+20000,duplicates,100,bounded heaps,26.6404,201,True
+20000,duplicates,500,sorting,316.1656,,True
+20000,duplicates,500,lazy heaps,30.7551,13476,True
+20000,duplicates,500,bounded heaps,28.4474,1001,True
